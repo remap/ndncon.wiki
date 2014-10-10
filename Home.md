@@ -20,11 +20,3 @@ Issues
 Releases
 ---
 Refer to this [github page](https://github.com/peetonn/ndncon/releases) for all releases.
-
-How to use
-===
-Configuration
----
-1. Start NdnCon app
-2. Choose menu NdnCon -> Preferences... (or press Cmd+,)
-3. Preferences window opens:
