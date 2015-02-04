@@ -19,4 +19,4 @@ Issues
 
 Releases
 ---
-Refer to this [github page](https://github.com/peetonn/ndncon/releases) for all releases.
+Refer to this [github page](https://github.com/remap/ndncon/releases) for all releases.
