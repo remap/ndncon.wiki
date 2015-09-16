@@ -8,9 +8,6 @@
 
 - Provide your username and publishing prefix (usually, publishing prefix should correspond to your certificate issued by [ndncert](http://ndncert.named-data.net))
 
->NOTE: every time you change any of settings on this tab, NdnCon will try to establish connection with NDN daemon using these settings and register your NDN-RTC publishing prefix if it's last attempt of doing this was successful. If NdnCon experience any kind of error during this operation, it'll notify user with the following alert:
-![connection error alert](https://www.dropbox.com/s/wzl6o7s6y3hpe9c/Screen%20Shot%202014-10-09%20at%205.42.16%20PM%201.png?dl=1)
-
 ## Publishing settings
 - Choose "Advanced" tab on Preferences window
 - Advanced view allows you to configure such settings as logging level, forward error correction enabled by default and others:
