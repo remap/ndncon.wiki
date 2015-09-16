@@ -6,7 +6,7 @@
 
 ![preferences window](https://www.dropbox.com/s/8dmnavvbtb5h1sq/Screen%20Shot%202014-10-09%20at%205.26.42%20PM.png?dl=1)
 
-- Provide your username and publishing prefix (usually, publishing prefix should correspond to your certificate issued by [ndncert](http://ndncert.named-data.net))
+- Provide your username and publishing prefix in "General" tab (usually, publishing prefix should correspond to your certificate issued by [ndncert](http://ndncert.named-data.net))
 
 ## Publishing settings
 - Choose "Advanced" tab on Preferences window
