@@ -11,7 +11,7 @@
 ## Publishing settings
 - Choose "Advanced" tab on Preferences window
 - Advanced view allows you to configure such settings as logging level, forward error correction and others:
-![advanced settings](https://www.dropbox.com/s/rlke9pgxitfuakl/Screen%20Shot%202014-10-09%20at%205.44.41%20PM.png?dl=1)
+![advanced settings](https://www.dropbox.com/s/9ldcgo3fo68g2uq/Screen%20Shot%202015-09-16%20at%205.02.59%20PM.png?dl=1)
 - Choose "Media streams" and make sure that your configuration satisfies your needs (you can add/remove audio/video streams and encoding threads):
 ![media streams](https://www.dropbox.com/s/79g19w4p6k1dvpz/Screen%20Shot%202015-09-16%20at%204.59.42%20PM.png?dl=1)
 
