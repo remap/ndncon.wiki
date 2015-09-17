@@ -13,7 +13,7 @@
 - Advanced view allows you to configure such settings as logging level, forward error correction and others:
 ![advanced settings](https://www.dropbox.com/s/rlke9pgxitfuakl/Screen%20Shot%202014-10-09%20at%205.44.41%20PM.png?dl=1)
 - Choose "Media streams" and make sure that your configuration satisfies your needs (you can add/remove audio/video streams and encoding threads):
-![media streams](https://www.dropbox.com/s/196n7abhe5ycwro/Screen%20Shot%202014-10-09%20at%205.44.54%20PM.png?dl=1)
+![media streams](https://www.dropbox.com/s/79g19w4p6k1dvpz/Screen%20Shot%202015-09-16%20at%204.59.42%20PM.png?dl=1)
 
 > This view allows you to configure your default publishing configuration according to the [NDN-RTC namespace]() where each publisher can have several cameras/microphones connected which and publish in several different encoding rates simultaneously:
 
