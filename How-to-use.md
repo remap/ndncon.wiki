@@ -46,7 +46,9 @@ $ nfdc register / udp://&lt;your_home_hub_name_or_ip_address&gt;
 
 _Two-way prefix registration ensures that other users will see your published information as well as you will be able to fetch theirs._
 
-# Configure
+# How to publish media stream
+
+
 ## Basic settings
 - Start NdnCon app
 - Select menu "NdnCon" -> "Preferences..." (or press Cmd+,)
