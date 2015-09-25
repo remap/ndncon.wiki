@@ -27,7 +27,7 @@ Issues
 - for any found issues/suggestions, please create an issue in the [Redmine](http://redmine.named-data.net/projects/ndnrtc) with the prefix “[NdnCon]” in the issue subject;
 - attach MacOS crash report, if available.
 
-Manual
+User guide
 ---
 Please, refer to this [wiki page](https://github.com/remap/ndncon/wiki/How-to-use) for more details on how to use&configure _ndncon_ and NFD.
 Download
