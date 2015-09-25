@@ -1,3 +1,26 @@
+# Overview
+There are few distinct atomic tasks a user may want to perform using _ndncon_:
+- Fetch arbitrary media stream from other active user 
+- Publish own media stream
+- Join existing group text chat
+- Start new group text chat
+
+One may combine these atomic tasks in order to establish multiple streams fetching/publishing or bi-directional multi-party conference call.
+
+The remainder of this manual will focus on helping to accomplish these atomic tasks:
+- How to publish media stream
+- How to fetch media stream from active user
+- How to join group chat
+- How to start new group chat
+
+But before diving into more details, please make sure your system satisfies [Requirements](#Requirements) and [you are discoverable](#Setup for discovery) on NDN network.
+
+# Requirements
+- MacOS X 10.9 or later;
+- NFD or ndnd-tlv forwarder installed.
+
+# Setup for discovery
+
 # Configure
 ## Basic settings
 - Start NdnCon app
