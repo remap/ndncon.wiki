@@ -8,10 +8,14 @@ There are few distinct atomic tasks a user may want to perform using _ndncon_:
 One may combine these atomic tasks in order to establish multiple streams fetching/publishing or bi-directional multi-party conference call.
 
 The remainder of this manual will focus on helping to accomplish these atomic tasks:
-- How to publish media stream
-- How to fetch media stream from active user
-- How to join group chat
-- How to start new group chat
+- [How to publish media stream](#how-to-publish-media-stream)
+- [How to fetch media stream from active user](#how-to-fetch-media-stream-from-active-user)
+- [How to join group chat](#how-to-join-group-chat)
+- [How to start new group chat](#how-to-start-new-group-chat)
+
+You may as well be interested in advanced common practices like the following:
+- [How to setup bridging with existing conference call services]()
+- [How to organize a multi-party conference]()
 
 But before diving into more details, please make sure your system satisfies [Requirements](#requirements) and [you are discoverable](#discovery-setup) on NDN network.
 
