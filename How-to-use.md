@@ -13,13 +13,13 @@ The remainder of this manual will focus on helping to accomplish these atomic ta
 - How to join group chat
 - How to start new group chat
 
-But before diving into more details, please make sure your system satisfies [Requirements](#Requirements) and [you are discoverable](#Setup for discovery) on NDN network.
+But before diving into more details, please make sure your system satisfies [Requirements](#requirements) and [you are discoverable](#discovery-setup) on NDN network.
 
 # Requirements
 - MacOS X 10.9 or later;
 - NFD or ndnd-tlv forwarder installed.
 
-# Setup for discovery
+# Discovery Setup
 
 # Configure
 ## Basic settings
