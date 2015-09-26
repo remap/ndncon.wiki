@@ -19,7 +19,7 @@
 
 6. Reveal main _ndncon_ window:
 
-    ![roster](https://www.dropbox.com/s/dalgbs094l9mrww/roster_main.png?dl=0)
+    ![roster](https://www.dropbox.com/s/dalgbs094l9mrww/roster_main.png?dl=1)
     
     Next to your username you can find four buttons:
     - Settings
