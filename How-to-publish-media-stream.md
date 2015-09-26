@@ -5,15 +5,13 @@
 
 3. Provide your username and publishing prefix in "General" tab.
 
-    > **NOTE: Publishing prefix should be the same as your home hub's prefix. I.e. if you connect to REMAP hub, your publishing prefix should be _/ndn/edu/ucla/remap_. If these prefixes do not match, other users will unable to fetch your streams.**
+    > **NOTE: Publishing prefix should be the same as your home hub's prefix. I.e. if you connect to REMAP hub, your publishing prefix should be _/ndn/edu/ucla/remap_. If these prefixes do not match, other users will not be able to fetch your streams.**
 
 4. Choose "Advanced" tab on Preferences window and select "Media streams":
 
     ![media streams](https://www.dropbox.com/s/79g19w4p6k1dvpz/Screen%20Shot%202015-09-16%20at%204.59.42%20PM.png?dl=1)
 
-5. Add audio, video or screen sharing stream by clicking on corresponding button. This stream configuration will be used each time you want to start publishing. 
-
-    > You can configure each media stream by adding more media threads with different encoding quality or resolutions.
-
-
-    > This view allows you to configure your default publishing configuration according to the [NDN-RTC namespace]() where each publisher can have several cameras/microphones connected which and publish in several different encoding rates simultaneously:
+5. Add audio, video or screen sharing stream configuration by clicking on corresponding button. 
+  - This stream configuration will be used each time you want to start publishing. 
+  - You can configure each media stream by adding more media threads with different encoding quality or resolutions.
+    > This window allows you to configure your default publishing configuration according to the [NDN-RTC namespace]() where each publisher can have several cameras/microphones connected which and publish in several different encoding rates simultaneously:
