@@ -16,8 +16,8 @@ The remainder of this manual will focus on helping to accomplish these atomic ta
 - [How to start new group chat](https://github.com/remap/ndncon/wiki/How-to-start-new-group-chat)
 
 You may as well be interested in advanced common practices like the following:
-- [How to setup bridging with existing conference call services]()
-- [How to organize a multi-party conference]()
+- [How to bridge _ndncon_ with existing conferencing tools](https://github.com/remap/ndncon/wiki/How-to-bridge-ndncon-with-existing-conferencing-tools)
+- [How to organize a multi-party conference](https://github.com/remap/ndncon/wiki/How-to-organize-a-multi-party-conference)
 
 # Requirements
 - MacOS X 10.9 or later;
