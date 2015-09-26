@@ -14,4 +14,5 @@
 5. Add audio, video or screen sharing stream configuration by clicking on corresponding button. 
   - This stream configuration will be used each time you want to start publishing. 
   - You can configure each media stream by adding more media threads with different encoding quality or resolutions.
+    
     > This window allows you to configure your default publishing configuration according to the [NDN-RTC namespace]() where each publisher can have several cameras/microphones connected which and publish in several different encoding rates simultaneously:
