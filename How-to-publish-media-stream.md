@@ -15,4 +15,15 @@
   - This stream configuration will be used each time you want to start publishing. 
   - You can configure each media stream by adding more media threads with different encoding quality or resolutions.
     
-    > This window allows you to configure your default publishing configuration according to the [NDN-RTC namespace]() where each publisher can have several cameras/microphones connected which and publish in several different encoding rates simultaneously:
+    > This window allows you to configure your default publishing configuration according to the NDN-RTC namespace where each publisher can have several cameras/microphones connected and publish in several different encoding rates simultaneously
+
+6. Reveal main _ndncon_ window:
+
+    ![roster](https://www.dropbox.com/s/dalgbs094l9mrww/roster_main.png?dl=0)
+    
+    Next to your username you can find four buttons:
+    - Settings
+    - Audio filter
+    - Video filter
+    - Publish button
+      Audio and Video filters allow you to quickly enable or disable streams from your configuration (defined at step 5). Filters are also active during publishing.
