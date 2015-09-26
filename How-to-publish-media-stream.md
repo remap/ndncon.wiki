@@ -1,3 +1,4 @@
+0. Make sure you are [discoverable](https://github.com/remap/ndncon/wiki/How-to-use#discovery-setup)
 1. Open _ndncon_ Preferences (click setting button on the main _ndncon_ window, the one with gear icon, or press hotkey `⌘+,`)
 2. Preferences window should appear:
 
