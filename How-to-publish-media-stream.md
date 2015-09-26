@@ -29,6 +29,8 @@
     
     Audio and Video filters allow you to quickly enable or disable streams from your configuration (defined at step 5). Filters are also active during publishing.
 
-7. Click on "Publish" button. "streams" window should appear and you should see your streams in upper area:
+    > NOTE: Publish button is disabled if all filters are turned off.
+
+7. Click on "Publish" button (it should turn glowing green). "streams" window should appear with your currently published streams in the upper section:
 
     ![publishing](https://www.dropbox.com/s/lsjwwa2z4ft5a55/publishing.png?dl=1)
