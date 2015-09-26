@@ -26,4 +26,4 @@
     - Audio filter
     - Video filter
     - Publish button
-      Audio and Video filters allow you to quickly enable or disable streams from your configuration (defined at step 5). Filters are also active during publishing.
+    Audio and Video filters allow you to quickly enable or disable streams from your configuration (defined at step 5). Filters are also active during publishing.
