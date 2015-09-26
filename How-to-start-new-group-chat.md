@@ -5,7 +5,7 @@
 
 2. Type in chatroom name in the text field and press "Create chatroom" (button will turn glowing green):
 
-    ![create chat](https://www.dropbox.com/s/p8ldh3jxtdjuh1u/createchat.png?dl=0)
+    ![create chat](https://www.dropbox.com/s/p8ldh3jxtdjuh1u/createchat.png?dl=1)
 
     > Chat history will be loaded in the window if you have previously joined or created this chatroom
 
