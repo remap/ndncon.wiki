@@ -1,4 +1,4 @@
-1. Open _ndncon_ Preferences (click setting button, the one with a gear icon, or hotkey `⌘+,`)
+1. Open _ndncon_ Preferences (click setting button on the main _ndncon_ window, the one with gear icon, or press hotkey `⌘+,`)
 2. Preferences window should appear:
 
     ![preferences window](https://www.dropbox.com/s/8dmnavvbtb5h1sq/Screen%20Shot%202014-10-09%20at%205.26.42%20PM.png?dl=1)
