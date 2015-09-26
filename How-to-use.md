@@ -10,14 +10,14 @@ One may combine these atomic tasks in order to establish multiple streams fetchi
 > Before diving into more details, please make sure your system satisfies [Requirements](#requirements) and [you are discoverable](#discovery-setup) on NDN network.
 
 The remainder of this manual will focus on helping to accomplish these atomic tasks:
-- [How to publish media stream](https://github.com/remap/ndncon/wiki/How-to-publish-media-stream)
 - [How to fetch media stream from active user](https://github.com/remap/ndncon/wiki/How-to-fetch-media-stream-from-active-user)
+- [How to publish media stream](https://github.com/remap/ndncon/wiki/How-to-publish-media-stream)
 - [How to join group chat](https://github.com/remap/ndncon/wiki/How-to-join-group-chat)
 - [How to start new group chat](https://github.com/remap/ndncon/wiki/How-to-start-new-group-chat)
 
 You may as well be interested in advanced common practices like the following:
-- [How to bridge _ndncon_ with existing conferencing tools](https://github.com/remap/ndncon/wiki/How-to-bridge-ndncon-with-existing-conferencing-tools)
 - [How to organize a multi-party conference](https://github.com/remap/ndncon/wiki/How-to-organize-a-multi-party-conference)
+- [How to bridge _ndncon_ with existing conferencing tools](https://github.com/remap/ndncon/wiki/How-to-bridge-ndncon-with-existing-conferencing-tools)
 
 # Requirements
 - MacOS X 10.9 or later;
