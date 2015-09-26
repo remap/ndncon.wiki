@@ -46,8 +46,13 @@ $ nfdc register / udp://&lt;your_home_hub_name_or_ip_address&gt;
 
 _Two-way prefix registration ensures that other users will see your published information as well as you will be able to fetch theirs._
 
-# How to publish media stream
+## How to publish media stream
 
+## How to fetch media stream
+
+## How to join group chat
+
+## How to start new group chat
 
 ## Basic settings
 - Start NdnCon app
