@@ -21,7 +21,7 @@ You may as well be interested in advanced common practices like the following:
 
 # Requirements
 - MacOS X 10.9 or later;
-- NFD or ndnd-tlv forwarder (installed)[http://named-data.net/doc/NFD/current/INSTALL.html] and (configured)[http://named-data.net/doc/NFD/current/FAQ.html#how-to-configure-nfd-security] properly.
+- NFD or ndnd-tlv forwarder [installed](http://named-data.net/doc/NFD/current/INSTALL.html) and [configured](http://named-data.net/doc/NFD/current/FAQ.html#how-to-configure-nfd-security) properly.
 
 # Discovery Setup
 Automatic user discovery supported by _ndncon_ helps discover new active users on your NDN network. This is crucial if you'd like to have stream followers (those who will fetch your media streams).
