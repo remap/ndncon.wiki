@@ -2,7 +2,7 @@ To run _ndncon_ on your Mac, you need to install ndn-cxx, NFD and other prerequi
 
 This wiki page focuses on getting started quickly with _ndncon_ by installing the binary version (and using NFD installed via MacPorts). If you want to build source code,  please click [here](https://https://github.com/remap/ndncon/wiki/Get-started-on-ndncon-quickly).
 
-#Installing binaries 
+# Quick start for NdnCon on MacOS X  
 
 ## Install NFD
 
@@ -70,7 +70,7 @@ nfdc register / udp://_hubaddress_(e.g._aleph.ndn.ucla.edu_)
 Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Origin: 255, Cost: 0, Flags: 1, )
     ```
 
-## NdnCon
+## Download and Configure NdnCon
 
 4. Download _ndncon_ and configure it:
 
