@@ -73,9 +73,11 @@ Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Orig
 
 ## Download _ndncon_ and Configure it:
 
-6. Download _ndncon_ and configure it:
+6. Download _ndncon_:
 
     _ndncon_ download link: https://github.com/remap/ndncon/releases
+
+7. Configure _ndncon_:
 
     Double click _ndncon_ app to open it. Then your Mac will ask your permission to unlock Keychain for _ndncon_, choose "always allow".
 
@@ -96,4 +98,4 @@ Setting up prefix and _ndncon_ username:
 
 ## Fetch a stream 
 
-7. Fetch media stream from active user, please see [here](https://github.com/remap/ndncon/wiki/How-to-fetch-media-stream-from-active-user). Some demo streams like "remap" and "freeculture" are always available and should appear when you start it first - try these. 
+8. Fetch media stream from active user, please see [here](https://github.com/remap/ndncon/wiki/How-to-fetch-media-stream-from-active-user). Some demo streams like "remap" and "freeculture" are always available and should appear when you start it first - try these. 
