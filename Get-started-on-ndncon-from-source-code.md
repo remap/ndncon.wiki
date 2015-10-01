@@ -61,7 +61,7 @@ nfd-start
 
     Connect to your home hub: find a hub geographically nearby to you on [NDN testbed](http://ndnmap.arl.wustl.edu/), zoom in and click the hub node icon on the map.
 
-    From the hub NFD status webpage, copy the url or ip address from your browser url bar. For example, click REMAP hub, copy the url, and get url like "_http://aleph.ndn.ucla.edu/_". Remove "http", "/" and ":" and get a string like "aleph.ndn.ucla.edu", and then enter:
+    From the hub NFD status webpage, copy the url or ip address from your browser url bar. For example, click REMAP hub, copy the url, and get url like "_http://aleph.ndn.ucla.edu/_". Remove "http", "/" and ":" and get a string like "_aleph.ndn.ucla.edu_", and then enter:
      ```
 nfdc register / udp://_hubaddress_(e.g._aleph.ndn.ucla.edu_)
     ```
