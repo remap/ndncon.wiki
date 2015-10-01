@@ -70,7 +70,7 @@ nfdc register / udp://_hubaddress_(e.g._aleph.ndn.ucla.edu_)
 Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Origin: 255, Cost: 0, Flags: 1, )
     ```
 
-## Download and Configure NdnCon
+## Download and Configure _ndncon_
 
 4. Download _ndncon_ and configure it:
 
