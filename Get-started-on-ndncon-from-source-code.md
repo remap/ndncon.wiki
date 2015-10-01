@@ -2,7 +2,11 @@ To run _ndncon_ on your Mac, you need to install ndn-cxx, NFD and other prerequi
 
 This wiki page focus on starting _ndncon_ by building source code. If you want to install binaries directly, please click [here](https://https://github.com/remap/ndncon/wiki/Get-started-on-ndncon-quickly).
 
-# Building from source
+# Get started by building from source code on MacOS X
+
+## Install NFD
+
+(If you don't already have it another way.)
 
 0. Open Mac App Store, search Xcode and install it. After installation, open Xcode and agree its terms and conditions.
 
@@ -43,6 +47,10 @@ sudo ./waf install
 sudo cp /usr/local/etc/ndn/nfd.conf.sample /usr/local/etc/ndn/nfd.conf
     ```
 
+## Register a route
+
+(If this is not done in another way in your own configuration.)
+
 5. Start NFD and connect to NDN testbed hub:
 
     ```
@@ -53,7 +61,7 @@ nfd-start
 
     Connect to your home hub: find a hub geographically nearby to you on [NDN testbed](http://ndnmap.arl.wustl.edu/), zoom in and click the hub node icon on the map.
 
-    From the hub NFD status webpage, copy the url from your browser url bar. For example, click REMAP hub, copy the url, and get url like "http://aleph.ndn.ucla.edu/". Remove "http", "/" and ":" and get a string like "aleph.ndn.ucla.edu", and then enter:
+    From the hub NFD status webpage, copy the url or ip address from your browser url bar. For example, click REMAP hub, copy the url, and get url like "_http://aleph.ndn.ucla.edu/_". Remove "http", "/" and ":" and get a string like "aleph.ndn.ucla.edu", and then enter:
      ```
 nfdc register / udp://_hubaddress_(e.g._aleph.ndn.ucla.edu_)
     ```
@@ -63,6 +71,8 @@ nfdc register / udp://_hubaddress_(e.g._aleph.ndn.ucla.edu_)
 Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Origin: 255, Cost: 0, Flags: 1, )
     ```
 
+## Download _ndncon_ and Configure it:
+
 6. Download _ndncon_ and configure it:
 
     _ndncon_ download link: https://github.com/remap/ndncon/releases
@@ -71,11 +81,16 @@ Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Orig
 
     Open _ndncon_ Preferences window (click setting button, the one with a gear icon, or hotkey “⌘+,”)
 Setting up prefix and _ndncon_ username:
-    add ndncon Preferences window png failed
+
+    ![_ndncon_ Preferences window](https://www.dropbox.com/s/rl1qxdhw1wqii2v/Screen%20Shot%202014-10-09%20at%205.26.42%20PM.png?dl=0)
+    Setting up prefix and _ndncon_ username:
 
     Open “General” tab:
+
    Fill in a username (avoid using slashes - this will be your _ndncon_ username, the one that other people will see in “Active users” window)
 
     Fill in your NDN home hub prefix. For example, if you connect to REMAP hub, the prefix should be /ndn/edu/ucla/remap (make sure that this prefix corresponds to your home hub’s prefix, otherwise you won’t be discoverable for other _ndncon_ users) You can find all NDN testbed hub prefix [here](http://www.arl.wustl.edu/~jdd/ndnstatus/ndn_prefix/tbs_ndnx.html).
 
-7. Fetch media stream from active user, please see [here](https://github.com/remap/ndncon/wiki/How-to-fetch-media-stream-from-active-user).
+## Fetch a stream 
+
+7. Fetch media stream from active user, please see [here](https://github.com/remap/ndncon/wiki/How-to-fetch-media-stream-from-active-user). Some demo streams like "remap" and "freeculture" are always available and should appear when you start it first - try these. 
