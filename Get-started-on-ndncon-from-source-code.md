@@ -82,7 +82,10 @@ Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Orig
     Open _ndncon_ Preferences window (click setting button, the one with a gear icon, or hotkey “⌘+,”)
 Setting up prefix and _ndncon_ username:
 
+    ![_ndncon_ setting button](https://www.dropbox.com/s/6nnnpja5oque5ii/Setting%20Icon.png?dl=0)
+
     ![_ndncon_ Preferences window](https://www.dropbox.com/s/rl1qxdhw1wqii2v/Screen%20Shot%202014-10-09%20at%205.26.42%20PM.png?dl=0)
+
     Setting up prefix and _ndncon_ username:
 
     Open “General” tab:
