@@ -1,11 +1,14 @@
-To run _ndncon_ on your Mac, you need to install ndn-cxx, NFD and other prerequisites first. There are two ways to install these software: building from source and installing from binaries. The followings are brief steps and detailed information is here: [Getting started with ndn-cxx](http://named-data.net/doc/ndn-cxx/current/INSTALL.html), [Getting Started with NFD](http://named-data.net/doc/NFD/current/INSTALL.html) and [NFD FAQ](http://named-data.net/doc/NFD/current/FAQ.html). Read the rest of [this wiki](https://github.com/remap/ndncon/wiki) for advanced usage.
+To run _ndncon_ on your Mac, you need to install ndn-cxx, NFD and other prerequisites first. There are two ways to install these: building from source and installing from binaries. The followings are brief steps and detailed information is here: [Getting started with ndn-cxx](http://named-data.net/doc/ndn-cxx/current/INSTALL.html), [Getting Started with NFD](http://named-data.net/doc/NFD/current/INSTALL.html) and [NFD FAQ](http://named-data.net/doc/NFD/current/FAQ.html). Read the rest of [this wiki](https://github.com/remap/ndncon/wiki) for advanced usage.
 
-This wiki page focus on starting _ndncon_ by installing binaries directly. If you want to building source code,  please click [here](https://https://github.com/remap/ndncon/wiki/Get-started-on-ndncon-quickly).
+This wiki page focuses on getting started quickly with _ndncon_ by installing the binary version (and using NFD installed via MacPorts). If you want to build source code,  please click [here](https://https://github.com/remap/ndncon/wiki/Get-started-on-ndncon-quickly).
 
+#Installing binaries 
 
-#Installing binaries directly
+## Install NFD
 
-0. Open Mac App Store, search Xcode and install it. After installation, open Xcode and agree its terms and conditions.
+(If you don't already have it another way.)
+
+0. Open Mac App Store, search for Xcode and install it. After installation, open Xcode and agree its terms and conditions.
 
 1. Install MacPorts and add NDN MacPorts repository:
 
@@ -41,6 +44,10 @@ sudo port upgrade nfd
 sudo cp /usr/local/etc/ndn/nfd.conf.sample /usr/local/etc/ndn/nfd.conf
     ```
 
+## Register a route
+
+(If this is not done in another way in your own configuration.)
+
 3. Start NFD and connect to NDN testbed hub:
 
     ```
@@ -63,6 +70,8 @@ nfdc register / udp://_hubaddress_(e.g._aleph.ndn.ucla.edu_)
 Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Origin: 255, Cost: 0, Flags: 1, )
     ```
 
+## NdnCon
+
 4. Download _ndncon_ and configure it:
 
     _ndncon_ download link: TBD
@@ -77,6 +86,8 @@ Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Orig
 
     Fill in a username (avoid using slashes - this will be your _ndncon_ username, the one that other people will see in “Active users” window)
 
-    Fill in your NDN home hub prefix. For example, if you connect to REMAP hub, the prefix should be /ndn/edu/ucla/remap (make sure that this prefix corresponds to your home hub’s prefix, otherwise you won’t be discoverable for other _ndncon_ users) You can find all NDN testbed hub prefix [here](http://www.arl.wustl.edu/~jdd/ndnstatus/ndn_prefix/tbs_ndnx.html).
+    Fill in your NDN home hub prefix, which must for now be a prefix routable by your hub. For example, if you connect to REMAP hub, the prefix should be /ndn/edu/ucla/remap (make sure that this prefix corresponds to your home hub’s prefix, otherwise you won’t be discoverable for other _ndncon_ users) You can find all NDN testbed hub prefix [here](http://www.arl.wustl.edu/~jdd/ndnstatus/ndn_prefix/tbs_ndnx.html).
 
-5. Fetch media stream from active user, please see [here](https://github.com/remap/ndncon/wiki/How-to-fetch-media-stream-from-active-user).
+## Fetch a stream 
+
+5. Fetch media stream from active user, please see [here](https://github.com/remap/ndncon/wiki/How-to-fetch-media-stream-from-active-user). Some demo streams should appear when you start it first - try these. 
