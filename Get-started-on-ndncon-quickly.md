@@ -16,7 +16,7 @@ This wiki page focuses on getting started quickly with _ndncon_ by installing th
 
     NFD and related ports are not part of the official MacPorts repository. In order to use these ports, you will need to add the NDN MacPorts repository to your local configuration. 
 
-    You will need to modify the list of source URLs for MacPorts. By default your MacPorts are installed in _/opt/local_, add the following line to _/opt/local/etc/macports/sources.conf_ before or after the default port repository:
+    You will need to modify the list of source URLs for MacPorts. By default your MacPorts is installed in _/opt/local_, add the following line to _/opt/local/etc/macports/sources.conf_ before or after the default port repository:
 
     ```
 rsync://macports.named-data.net/macports/
@@ -36,7 +36,7 @@ sudo port selfupdate
 sudo port upgrade nfd
     ```
 
-2. Configure NFD and connect to NDN testbed hub:
+2. Configure NFD:
 
     Open terminal and enter: 
 
@@ -58,7 +58,7 @@ nfd-start
 
     Connect to your home hub: find a hub geographically nearby to you on [NDN testbed](http://ndnmap.arl.wustl.edu/), zoom in and click the hub node icon on the map.
 
-    From the hub NFD status webpage, copy the url from your browser url bar. For example, click REMAP hub, copy the url, and get url like "http://aleph.ndn.ucla.edu/". Remove "http", "/" and ":" and get "aleph.ndn.ucla.edu", and then enter:
+    From the hub NFD status webpage, copy the url or ip address from your browser url bar. For example, click REMAP hub, copy the url, and get url like "http://aleph.ndn.ucla.edu/". Remove "http", "/" and ":" and get "_aleph.ndn.ucla.edu_", and then enter:
 
     ```
 nfdc register / udp://_hubaddress_(e.g._aleph.ndn.ucla.edu_)
@@ -79,8 +79,10 @@ Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Orig
     Double click _ndncon_ app to open it. Then your Mac will ask your permission to unlock Keychain for _ndncon_, choose "always allow".
 
     Open _ndncon_ Preferences window (click setting button, the one with a gear icon, or hotkey “⌘+,”)
-    add ndncon Preferences window png failed
-    Setting up prefix and _ndncon_ username:
+
+    ![_ndncon_ Preferences window](https://www.dropbox.com/s/rl1qxdhw1wqii2v/Screen%20Shot%202014-10-09%20at%205.26.42%20PM.png?dl=0)
+
+    Set up prefix and _ndncon_ username:
 
     Open “General” tab:
 
@@ -90,4 +92,4 @@ Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Orig
 
 ## Fetch a stream 
 
-5. Fetch media stream from active user, please see [here](https://github.com/remap/ndncon/wiki/How-to-fetch-media-stream-from-active-user). Some demo streams should appear when you start it first - try these. 
+5. Fetch media stream from active user, please see [here](https://github.com/remap/ndncon/wiki/How-to-fetch-media-stream-from-active-user). Some demo streams like "remap" and "freeculture" are always available and should appear when you start it first - try these. 
