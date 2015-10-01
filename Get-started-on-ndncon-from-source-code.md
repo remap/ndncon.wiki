@@ -1,6 +1,6 @@
 To run _ndncon_ on your Mac, you need to install ndn-cxx, NFD and other prerequisites first. There are two ways to install these software: building from source and installing from binaries. The followings are brief steps and detailed information is here: [Getting started with ndn-cxx](http://named-data.net/doc/ndn-cxx/current/INSTALL.html), [Getting Started with NFD](http://named-data.net/doc/NFD/current/INSTALL.html) and [NFD FAQ](http://named-data.net/doc/NFD/current/FAQ.html). Read the rest of [this wiki](https://github.com/remap/ndncon/wiki) for advanced usage.
 
-This wiki page focus on starting _ndncon_ by building source code. If you want to install binaries directly, please click [here](https://https://github.com/remap/ndncon/wiki/Get-started-on-ndncon-quickly)
+This wiki page focus on starting _ndncon_ by building source code. If you want to install binaries directly, please click [here](https://https://github.com/remap/ndncon/wiki/Get-started-on-ndncon-quickly).
 
 # Building from source
 
