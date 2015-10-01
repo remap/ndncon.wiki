@@ -65,7 +65,7 @@ Successful in name registration: ControlParameters(Name: /ndn, FaceId: 260, Orig
 
 6. Download _ndncon_ and configure it:
 
-    _ndncon_ download link: TBD
+    _ndncon_ download link: https://github.com/remap/ndncon/releases
 
     Double click _ndncon_ app to open it. Then your Mac will ask your permission to unlock Keychain for _ndncon_, choose "always allow".
 
