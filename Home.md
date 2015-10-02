@@ -4,7 +4,7 @@ _ndncon_
 
 _ndncon_ (NDN conferencing tool) is a OS X Cocoa application which uses [NDN-RTC](https://github.com/remap/ndnrtc) library for providing audio/video conferencing functionality. _ndncon_ introduces a _"Video Twitter"_ usage paradigm however it can also be used for establishing point-to-point real-time calls and many-to-many conferences.
 
-> [**Quick start guide**](https://github.com/remap/ndncon/wiki/Quick-start-guide)
+> [**Get started on ndncon quickly**](https://github.com/remap/ndncon/wiki/Get-started-on-ndncon-quickly)
 
 ### Video Twitter Paradigm
 NDN-RTC offers hard challenges to overcome in order to enable low-latency communication on NDN network. Our development team put all efforts on solving these crucial streaming issues. We acknowledge, however, that in order to provide conferencing tool with traditional approach, there is a need in reliable NDN-signaling conferencing protocol which will allow users to "Call-in", "Answer/Reject call", etc. We decided to put aside development of such protocol as for right now and focus on optimizing streaming experience. Such protocol can be a good engineering and research topic for interested parties. Thus, current versions of _ndncon_ offer new _"Video Twittter"_ approach.
