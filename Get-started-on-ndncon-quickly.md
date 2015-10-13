@@ -1,0 +1,1 @@
+Please see [https://github.com/remap/ndncon/wiki/Get-started-with-ndncon-quickly](https://github.com/remap/ndncon/wiki/Get-started-with-ndncon-quickly)
