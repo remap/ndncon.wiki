@@ -5,7 +5,6 @@ This wiki page focuses on getting started quickly with _ndncon_ by installing th
 # Quick start for _ndncon_ on MacOS X  
 
 ## Install NFD
-
 (If you don't already have it another way.)
 
 0. Open Mac App Store, search for Xcode and install it. After installation, open Xcode and agree its terms and conditions.
@@ -14,7 +13,11 @@ This wiki page focuses on getting started quickly with _ndncon_ by installing th
 
     If you are not using MacPorts yet, go to the [MacPorts website](https://www.macports.org/install.php) and install the MacPorts package.
 
-    NFD and related ports are not part of the official MacPorts repository. In order to use these ports, you will need to add the NDN MacPorts repository to your local configuration. 
+There are two options to install NFD - use MacPorts or build from sources. One can choose either way.
+
+### MacPorts
+
+2. NFD and related ports are not part of the official MacPorts repository. In order to use these ports, you will need to add the NDN MacPorts repository to your local configuration. 
 
     You will need to modify the list of source URLs for MacPorts. By default your MacPorts is installed in _/opt/local_, add the following line to _/opt/local/etc/macports/sources.conf_ before or after the default port repository:
 
@@ -36,12 +39,56 @@ sudo port selfupdate
 sudo port upgrade nfd
     ```
 
+### NFD from sources
+1. Install NFD dependencies:
+
+    Open terminal and enter: 
+    ```
+sudo port install pkgconfig boost sqlite3 libcryptopp
+    ```
+
+2. Open terminal on Mac, and download ndn-cxx and NFD source code from Github:
+
+    ```
+## Download ndn-cxx
+git clone https://github.com/named-data/ndn-cxx
+## Download NFD
+git clone --recursive https://github.com/named-data/NFD
+    ```
+
+3. To install ndn-cxx, change directory to the ndn-cxx root. Enter:
+
+    ```
+cd _path/to/ndn-cxx_
+./waf configure
+./waf
+sudo ./waf install
+    ```
+
+4. To install NFD, change directory to the NFD root. Enter:
+
+    ```
+cd _path/to/nfd_
+./waf configure
+./waf
+sudo ./waf install
+    ```
+
 2. Configure NFD:
 
     Open terminal and enter: 
 
     ```
 sudo cp /usr/local/etc/ndn/nfd.conf.sample /usr/local/etc/ndn/nfd.conf
+    ```
+
+3. Configure NFD [security](http://named-data.net/doc/NFD/current/FAQ.html#how-to-configure-nfd-security):
+    Open terminal and enter: 
+    ```
+ndnsec-keygen /`whoami` | ndnsec-install-cert -
+sudo mkdir -p /usr/local/etc/ndn/keys
+ndnsec-cert-dump -i /`whoami` > default.ndncert
+sudo mv default.ndncert /usr/local/etc/ndn/keys/default.ndncert
     ```
 
 ## Register a route
